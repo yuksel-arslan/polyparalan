@@ -1,0 +1,12 @@
+# requirements.txt
+aiohttp==3.9.1              # Asenkron HTTP istekleri
+web3==6.15.1                 # Ethereum/Polygon bağlantısı
+numpy==1.24.3                # Matematiksel hesaplamalar
+pandas==2.1.4                # Veri analizi
+python-dotenv==1.0.0         # Environment değişkenleri
+openai==1.6.1                # GPT-4 entegrasyonu
+asyncio==3.4.3               # Asenkron işlemler
+schedule==1.2.0              # Zamanlanmış görevler
+ccxt==4.1.22                 # Kripto verileri
+ta-lib==0.4.28               # Teknik analiz
+redis==5.0.1                  # Cache ve rate limiting

@@ -1,0 +1,25 @@
+polymarket_bot/
+├── core/
+│   ├── __init__.py
+│   ├── config.py           # API anahtarları, ayarlar
+│   ├── client.py            # Polymarket API istemcisi
+│   └── models.py            # Veri modelleri
+├── strategies/
+│   ├── __init__.py
+│   ├── sprint1_market_maker.py     # Piyasa yapıcılık
+│   ├── sprint2_correlation_arb.py  # Korelasyon arbitrajı
+│   ├── sprint3_contrarian.py       # Tersine yatırım
+│   ├── sprint4_ai_arbitrage.py     # AI destekli arbitraj
+│   ├── sprint5_airdrop_farmer.py   # Airdrop çiftçiliği
+│   └── sprint6_time_decay.py       # Zaman bozunumu
+├── utils/
+│   ├── risk_manager.py     # Risk yönetimi (Kelly Criterion)
+│   ├── logger.py           # Loglama
+│   └── notifications.py    # Bildirimler
+├── data/
+│   ├── market_data.py      # Piyasa veri toplayıcı
+│   └── ai_analyzer.py      # AI analiz modülü
+├── tests/
+│   └── test_strategies.py
+├── requirements.txt
+└── main.py                  # Ana orchestrator
